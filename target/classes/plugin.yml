@@ -1,0 +1,8 @@
+name: Whiskey
+version: '1.5'
+main: me.zephi.whiskey.plugin.WhiskeyLoader
+authors: [ Zephi, VetrusGG ]
+description: Contains many useful libraries.
+api-version: 1.13
+load: POSTWORLD
+softdepend: [ ProtocolLib, ViaVersion ]
